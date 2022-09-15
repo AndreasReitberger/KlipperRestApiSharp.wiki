@@ -1,0 +1,1 @@
+The easiest way to connect safely to your moonraker server is to use the `api key`.
